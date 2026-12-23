@@ -8,9 +8,6 @@
 <!-- ======================= BADGES ======================= -->
 
 
-
-
-
 👩‍💻 Kelechi Happiness Uzoma
 
 Aspiring SOC Analyst | Cybersecurity | Threat Detection & Security Operations
