@@ -19,112 +19,53 @@
 
 
 👩‍💻 Kelechi Happiness Uzoma
-— Aspiring SOC Analyst
 
-  an aspiring Cybersecurity Analyst passionate about Threat Detection and Security Operations (SOC).
+Aspiring SOC Analyst | Cybersecurity | Threat Detection & Security Operations
 
-I’m currently building practical, hands-on experience through labs, CTF challenges, and real-world simulations as I work toward my first role in cybersecurity.
+I’m an aspiring Cybersecurity Analyst focused on Security Operations, threat detection and network security.
 
+I enjoy analysing network traffic, investigating suspicious activities, reviewing security logs and learning how to identify potential threats.
 
-👋 About Me
-	•	🎓 [cybersecurity] in [Computer science] — [Silicon Delta]
-	•	📍 Based in [Nigeria]
-	•	📜 Google Cybersecurity Certificate — Completed
-	•	🌱 Currently learning: Splunk, ELK Stack, TryHackMe
-	•	🎯 Goal: Land my first SOC Analyst role
+I’m building practical experience through hands-on cybersecurity labs, security projects and simulated investigations.
 
-💡 I enjoy analyzing logs, detecting suspicious activity, and understanding how attacks happen—and how to stop them.
+🔧 Technical Skills
 
-🔧 Skills & Tools
+* Network Traffic Analysis
+* Footprinting & Network Scanning
+* Log Analysis
+* Basic Vulnerability Assessment
+* Security Monitoring
 
-🛡️ Core Security Skills
-	•	Log Analysis & Event Correlation
-	•	Threat Detection & Monitoring
-	•	Network Traffic Analysis
-	•	Basic Vulnerability Assessment
+🛠️ Tools & Technologies
 
+* Wireshark
+* Nmap
+* Kali Linux
+* Python
+* Scapy
+* Splunk – Learning
+* Wazuh – Learning
+* ELK Stack – Learning
 
-🧰 Tools
+📂 Featured Projects
 
-<p>
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Splunk-000000?style=flat&logo=splunk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Nmap-214478?style=flat"/>
-  <img src="https://img.shields.io/badge/Wazuh-005571?style=flat"/>
-</p>
+* Penetration Testing: Footprinting & Network Scanning
+* Secure Coding Review: SQL Injection Detection and Remediation
+* Python Network Sniffer
+* Website Scam Investigation & Threat Analysis
+* PDF Password Recovery Lab
+* Phishing Awareness Training
 
+🎓 Certifications
 
-Tool	Level
-Wireshark	⭐⭐⭐ Familiar
-Splunk	🌱 Learning
-Nmap	🌱 Learning
-Wazuh	🌱 Learning
+* Google Cybersecurity Certificate
 
+🎯 Career Goal
 
-💻 Scripting
-	•	PowerShell (basic automation & scripting)
+Seeking an entry-level SOC Analyst opportunity where I can apply my developing skills in security monitoring, threat detection, incident investigation and security operations.
 
-📚 Frameworks
-	•	NIST Cybersecurity Framework
-	•	MITRE ATT&CK
+📫 Connect with me
 
-📂 Projects
-
-🖥️ Home Lab — SIEM Setup
-
-Built a personal SOC lab using VirtualBox, integrating Splunk and Wazuh to monitor logs from simulated attacks.
-
-Tools: Splunk Wazuh Linux VirtualBox
-🔗 View Project￼
-
-🚩 CTF Writeups
-
-Solved and documented cybersecurity challenges from TryHackMe and HackTheBox.
-
-Focus areas:
-	•	Log analysis
-	•	Threat hunting
-	•	Network forensics
-
-🔗 View Writeups￼
-
-🔍 Vulnerability Scanning Lab
-
-Scanned vulnerable machines like Metasploitable using Nessus and Nmap, then created structured reports.
-
-🔗 View Project
-
-📡 Network Traffic Analysis
-
-Captured and analyzed packets to detect suspicious behavior and anomalies.
-
-🔗 View Project￼
-
-📜 Certifications
-
-<p>
-  <img src="https://img.shields.io/badge/Google%20Cybersecurity-Certified-success?style=flat"/>
-  <img src="https://img.shields.io/badge/CompTIA%20Security+-In%20Progress-blue?style=flat"/>
-  <img src="https://img.shields.io/badge/ISC2%20CC-Planned-lightgrey?style=flat"/>
-</p>
-
-📫 Contact
-	•	💼 LinkedIn: https://linkedin.com/in/Uzomahappiness
-	•	📧 Email: kellysxx111@gmail.com
-	•	🐦 Twitter/X: https://twitter.com/KellyRems
-
-
-🚀 Career Objective
-
-Entry-level cybersecurity professional seeking a SOC Analyst role where I can:
-	•	Monitor and analyze security events
-	•	Detect and respond to threats
-	•	Continuously improve security operations
-
-
-
-<!-- ======================= FOOTER ======================= -->
-
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=120&section=
+* LinkedIn: [www.linkedin.com/in/
+kelechiuzoma]
+* GitHub: https://github.com/kellysxx
