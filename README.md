@@ -66,6 +66,5 @@ Seeking an entry-level SOC Analyst opportunity where I can apply my developing s
 
 📫 Connect with me
 
-* LinkedIn: [www.linkedin.com/in/
-kelechiuzoma]
+* LinkedIn: [www.linkedin.com/in/kelechiuzoma]
 * GitHub: https://github.com/kellysxx
