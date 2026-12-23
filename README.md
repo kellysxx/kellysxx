@@ -8,13 +8,6 @@
 <!-- ======================= BADGES ======================= -->
 
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-SOC%20Operations-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Level-Entry%20Level-green?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Certification-Google%20Cybersecurity-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Learning-Splunk%20%7C%20ELK%20%7C%20TryHackMe-purple?style=for-the-badge" />
-</p>
-
 
 
 
